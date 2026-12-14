@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pen Fight</title>
+<meta name="claude:search" content="A top-down pen fight desk game. Drag back on your pen and release to flick the other pen off a wooden school desk. Play against a friend on one device or against the computer, best of three rounds.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+/head><body><main>
+<h1>Pen Fight</h1>
+<button id="ai" aria-pressed="true">Vs computer</button><button id="two" aria-pressed="false">2 players</button><button id="re">Restart match</button>
+<p id="msg" aria-live="polite"></p>
+<canvas id="c" width="1120" height="660"></canvas>
+<p>Press on your pen, drag backwards, release. Press near an end to spin, near the middle to push straight.</p>
+</main>
+<script src="config.js"></script>
+<script src="physics.js"></script>
+<script src="game.js"></script>
+</body></html>
